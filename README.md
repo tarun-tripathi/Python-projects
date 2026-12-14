@@ -12,5 +12,7 @@ Smaller Python projects and experiments. My larger Python portfolio projects eac
 
 ## In this repository
 
-- [Path Finder in a Maze](path-finder.py), with its [README](README%20for%20Path%20Finder%20in%20a%20Maze%20using%20Python.md)
-- [Snake Water Gun Game](snake_water_gun_game.ipynb), with its [README](README%20for%20Project%20Title%3A%20Snake%20Water%20Gun%20Game.md)
+| Project | Description |
+|:--|:--|
+| [Path Finder in a Maze](path-finder) | BFS shortest path, animated in the terminal with `curses` |
+| [Snake Water Gun Game](snake-water-gun) | Rock-paper-scissors style game with numerical mapping logic |

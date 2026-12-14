@@ -1,4 +1,4 @@
-## Project Title: Snake Water Gun Game
+# Snake Water Gun Game
 
 This project implements a simple game of **Snake Water Gun** against the computer. It is a logic-based variation of the classic Rock-Paper-Scissors game, designed to demonstrate Python's conditional logic and numerical mapping.
 
@@ -42,3 +42,7 @@ The game determines the winner by evaluating the value of `computer - you`:
 | **You Lose** | `-1` or `2` |
 | **Draw** | `0` (when `computer == you`) |
 
+
+## Run it
+
+Open `snake_water_gun_game.ipynb` in Jupyter Notebook or Google Colab and run the cells. Type `s`, `w` or `g` when prompted.
