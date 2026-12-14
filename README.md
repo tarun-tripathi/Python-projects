@@ -1,28 +1,16 @@
 # Python Projects
 
-A collection of Python projects, from core fundamentals to object-oriented design and SQL persistence. Every project has its own README, runs with the standard library only, and includes unit tests where applicable.
+Smaller Python projects and experiments. My larger Python portfolio projects each have their own repository:
 
-## Core and object-oriented applications
+| Project | Repository |
+|:--|:--|
+| Personal Finance Tracker | [personal-finance-tracker](https://github.com/tarun-tripathi/personal-finance-tracker) |
+| Student Marks Manager | [student-marks-manager](https://github.com/tarun-tripathi/student-marks-manager) |
+| ATM System | [atm-system](https://github.com/tarun-tripathi/atm-system) |
+| Banking System | [banking-system](https://github.com/tarun-tripathi/banking-system) |
+| Domino's Ordering System | [dominos-ordering-system](https://github.com/tarun-tripathi/dominos-ordering-system) |
 
-| Project | What it shows | Skills |
-|:--|:--|:--|
-| [Student Marks Manager](student-marks-manager) | Command-line record keeping with averages, grades and score updates | Loops, conditionals, dictionaries |
-| [ATM System](atm-system) | PIN login, balance, deposits and withdrawals as reusable functions | Modular design, exception handling |
-| [Banking System](banking-system) | Savings and current accounts with their own rules | OOP: encapsulation, inheritance, polymorphism |
-| [Domino's Ordering System](dominos-ordering-system) | Menu, orders, receipts and database storage | OOP, file I/O, SQL, custom exceptions |
-| [Personal Finance Tracker](https://github.com/tarun-tripathi/personal-finance-tracker) | Income and expense tracking with exact money maths | Type casting, Decimal, shallow and deep copy |
+## In this repository
 
-## Earlier projects
-
-- [Path Finder in a Maze](path-finder.py)
-- [Snake Water Gun Game](snake_water_gun_game.ipynb)
-
-## Running any project
-
-```bash
-cd student-marks-manager      # or any project folder above
-python student_marks.py       # see each project's README for the file name
-python -m unittest -v         # run its tests
-```
-
-Requires Python 3.8 or newer.
+- [Path Finder in a Maze](path-finder.py), with its [README](README%20for%20Path%20Finder%20in%20a%20Maze%20using%20Python.md)
+- [Snake Water Gun Game](snake_water_gun_game.ipynb), with its [README](README%20for%20Project%20Title%3A%20Snake%20Water%20Gun%20Game.md)
